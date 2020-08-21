@@ -150,9 +150,9 @@ If you have planned to use at-least two or more (web/mail, etc) servers, then, f
 <br /><br />
 <br /><br />
 <a name="License"></a>
-### <b>LICENSE</b> for <b>Mail-Server-Scripts:</b>
+### <b>LICENSE</b> for <b>Server-Admin-Scripts:</b>
 <div width="100%"> 
- All Script(s)/Tool(s), Config(s)/Settings, etc For “Mail-Server-Scripts” (this project)
+ All Script(s)/Tool(s), Config(s)/Settings, etc For “Server-Admin-Scripts” (this project)
  are <b>Released with following four COMBINED LICENSE + RESTRICTION + PERMISSION</b>,
  (unless a different License is specifically mentioned)<b>:</b><dl>
  <dd> 
@@ -175,5 +175,6 @@ If you have planned to use at-least two or more (web/mail, etc) servers, then, f
 
 <br /><br />
 ### History<b>:</b>
+<b class="b">•</b> 2020-08-18 : Changed sentences to include our objectives about supporting most/any server admin scripts.<br />
 <b class="b">•</b> 2020-08-15 : Changed sentences to include our objectives about supporting most/any mail server scripts.<br />
 <b class="b">•</b> 2020-08-10 : This project was created.
